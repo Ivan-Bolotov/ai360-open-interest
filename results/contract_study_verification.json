@@ -1,0 +1,17 @@
+{
+  "NG": {
+    "matched_rows": 82927,
+    "matched_fields": 18,
+    "max_abs_diff": 0
+  },
+  "NR": {
+    "matched_rows": 59449,
+    "matched_fields": 18,
+    "max_abs_diff": 0
+  },
+  "BR": {
+    "matched_rows": 82946,
+    "matched_fields": 18,
+    "max_abs_diff": 0
+  }
+}

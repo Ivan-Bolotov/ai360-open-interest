@@ -1,0 +1,58 @@
+[
+  {
+    "ticker": "NG",
+    "historical_sample": false,
+    "raw_snapshots": 93227,
+    "scheduled_snapshots": 82927,
+    "snapshot_start": "2025-01-03 10:00:00",
+    "snapshot_end": "2026-10-30 23:50:00",
+    "verified_publication_snapshots": 62087,
+    "p0_available": 80401,
+    "p15_available": 78316,
+    "p0_and_p15_available": 77676,
+    "zero_short_people_fiz": 0,
+    "zero_short_people_yur": 0
+  },
+  {
+    "ticker": "BR",
+    "historical_sample": false,
+    "raw_snapshots": 93227,
+    "scheduled_snapshots": 82946,
+    "snapshot_start": "2025-01-03 10:00:00",
+    "snapshot_end": "2026-10-30 23:50:00",
+    "verified_publication_snapshots": 62106,
+    "p0_available": 80493,
+    "p15_available": 78409,
+    "p0_and_p15_available": 77501,
+    "zero_short_people_fiz": 0,
+    "zero_short_people_yur": 0
+  },
+  {
+    "ticker": "NR",
+    "historical_sample": false,
+    "raw_snapshots": 69513,
+    "scheduled_snapshots": 59449,
+    "snapshot_start": "2025-07-14 18:25:00",
+    "snapshot_end": "2026-10-30 23:50:00",
+    "verified_publication_snapshots": 59423,
+    "p0_available": 56360,
+    "p15_available": 54918,
+    "p0_and_p15_available": 53602,
+    "zero_short_people_fiz": 0,
+    "zero_short_people_yur": 0
+  },
+  {
+    "ticker": "NG",
+    "historical_sample": true,
+    "raw_snapshots": 15907,
+    "scheduled_snapshots": 15745,
+    "snapshot_start": "2020-02-04 10:05:00",
+    "snapshot_end": "2024-11-08 23:50:00",
+    "verified_publication_snapshots": 0,
+    "p0_available": 12880,
+    "p15_available": 12540,
+    "p0_and_p15_available": 11438,
+    "zero_short_people_fiz": 0,
+    "zero_short_people_yur": 0
+  }
+]

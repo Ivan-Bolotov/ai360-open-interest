@@ -1,0 +1,17 @@
+{
+  "environment": "Python 3.12",
+  "raw_hashes_verified": {
+    "modern": 4632,
+    "historical": 299
+  },
+  "command": "python reproduce.py --cached-only from raw cache without processed inputs",
+  "archive_reference_tables_matched": [
+    "correlations.csv",
+    "block_summary.csv",
+    "direction_tests.csv",
+    "historical_coverage.csv"
+  ],
+  "notebooks": "all code cells executed in an IPython process in sequence; hosted Colab and Kaggle UIs not exercised",
+  "fresh_iss": "503 from this environment; analysis run from captured raw responses",
+  "historical_coverage": "19 usable selected weeks out of 20 planned, no continuous old panel"
+}

@@ -1,0 +1,36 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+data/raw/
+data/processed/
+level_analysis/data/
+level_analysis/raw_history/
+screening/
+*.m4a
+*.wav
+*.zip
+
+results/forecast_ablation/predictions_*.csv.gz
+
+screening/
+# Локальные материалы исследования
+/private/
+/data/cache/
+/screening/
+/.idea/
+*.m4a
+*.mp3
+*.wav
+*.ogg
+*.mp4
+*.mov
+*.webm
+*.zip
+/experiments/feature_audit/results/*.parquet
+/experiments/holdout_5m/results/*_archive_predictions.csv.gz
+
+# Наборы для локального запуска
+*.parquet
+*.csv.gz
+*.env
+.env.*

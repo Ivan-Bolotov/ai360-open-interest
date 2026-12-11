@@ -1,0 +1,473 @@
+[
+  {
+    "ticker": "BR",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "all",
+    "n": 11869,
+    "days": 211,
+    "absolute_bps": 24.24644165564891,
+    "large_share": 0.2953071025360182,
+    "mae_gain_bps": -0.0417611109702825,
+    "brier_gain": -0.006629346953770978,
+    "residual_bps": 5.778066368166195,
+    "historical_median_mae_bps": 18.02335825550533,
+    "historical_median_rmse_bps": 34.18282992594749,
+    "price_mae_bps": 15.898966984062303,
+    "price_rmse_bps": 29.742072963793866,
+    "oi_mae_bps": 17.204782307348015,
+    "oi_rmse_bps": 32.955987148082784,
+    "both_mae_bps": 15.940728095032588,
+    "both_rmse_bps": 30.349456908253728,
+    "historical_brier": 0.2462238020185813,
+    "historical_direction_accuracy": 0.47903518630587016,
+    "price_brier": 0.20113515589979886,
+    "price_direction_accuracy": 0.4997838679000605,
+    "oi_brier": 0.24942438374800158,
+    "oi_direction_accuracy": 0.5022910002593585,
+    "both_brier": 0.20776450285356984,
+    "both_direction_accuracy": 0.5054033024984871,
+    "mae_gain_ci": [
+      -0.15999550405164586,
+      0.05974854758204577
+    ],
+    "brier_gain_ci": [
+      -0.010118817837525803,
+      -0.003709019342907713
+    ],
+    "price_residual_ci": [
+      4.540532448810612,
+      7.265865645439917
+    ],
+    "oi_direction_gain_ci": [
+      0.012194502909496101,
+      0.03457173464819674
+    ],
+    "oi_direction_gain": 0.023255813953488372
+  },
+  {
+    "ticker": "BR",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "events",
+    "n": 835,
+    "days": 192,
+    "absolute_bps": 30.66465474699146,
+    "large_share": 0.3508982035928144,
+    "mae_gain_bps": -0.2142626845890913,
+    "brier_gain": -0.01924301243460192,
+    "residual_bps": 5.9099341805063474,
+    "historical_median_mae_bps": 24.102054548078254,
+    "historical_median_rmse_bps": 44.71954546650388,
+    "price_mae_bps": 20.595209189436627,
+    "price_rmse_bps": 37.13040296859141,
+    "oi_mae_bps": 22.895375581842824,
+    "oi_rmse_bps": 42.39489861213564,
+    "both_mae_bps": 20.809471874025718,
+    "both_rmse_bps": 38.31131812827781,
+    "historical_brier": 0.29069045416922196,
+    "historical_direction_accuracy": 0.49135802469135803,
+    "price_brier": 0.201701012086356,
+    "price_direction_accuracy": 0.5098765432098765,
+    "oi_brier": 0.27962429381609355,
+    "oi_direction_accuracy": 0.5123456790123457,
+    "both_brier": 0.22094402452095796,
+    "both_direction_accuracy": 0.5098765432098765,
+    "mae_gain_ci": [
+      -0.6048559566436414,
+      0.21439848641575968
+    ],
+    "brier_gain_ci": [
+      -0.03271383747674818,
+      -0.00951532495343124
+    ],
+    "price_residual_ci": [
+      2.142333970319544,
+      10.348277691280954
+    ],
+    "oi_direction_gain_ci": [
+      -0.015562536717597154,
+      0.06290956749672345
+    ],
+    "oi_direction_gain": 0.020987654320987655
+  },
+  {
+    "ticker": "BR",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "quiet",
+    "n": 11034,
+    "days": 211,
+    "absolute_bps": 23.760742187525743,
+    "large_share": 0.29110023563530907,
+    "mae_gain_bps": -0.02870702233771904,
+    "brier_gain": -0.005674805475024029,
+    "residual_bps": 5.768087246967714,
+    "historical_median_mae_bps": 17.56335178420767,
+    "historical_median_rmse_bps": 33.249836689673934,
+    "price_mae_bps": 15.543577982658684,
+    "price_rmse_bps": 29.106728038570676,
+    "oi_mae_bps": 16.774145604048833,
+    "oi_rmse_bps": 32.129030499367566,
+    "both_mae_bps": 15.572285004996402,
+    "both_rmse_bps": 29.660080331971354,
+    "historical_brier": 0.24285877985564994,
+    "historical_direction_accuracy": 0.4781072789811286,
+    "price_brier": 0.20109233462775108,
+    "price_direction_accuracy": 0.4990238914195408,
+    "oi_brier": 0.24713899994277622,
+    "oi_direction_accuracy": 0.5015338849121502,
+    "both_brier": 0.20676714010277517,
+    "both_direction_accuracy": 0.5050664683461932,
+    "mae_gain_ci": [
+      -0.14730499126865376,
+      0.0732719108498315
+    ],
+    "brier_gain_ci": [
+      -0.008810931143544844,
+      -0.0030432810709001144
+    ],
+    "price_residual_ci": [
+      4.628641561783289,
+      7.10611501073543
+    ],
+    "oi_direction_gain_ci": [
+      0.011660997737627455,
+      0.03561862217622696
+    ],
+    "oi_direction_gain": 0.02342660593102166
+  },
+  {
+    "ticker": "BR",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "event_minus_quiet",
+    "metric": "absolute",
+    "gap_bps": 6.9039125594657165,
+    "gap_ci": [
+      2.320560854154076,
+      12.526819386588175
+    ]
+  },
+  {
+    "ticker": "BR",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "event_minus_quiet",
+    "metric": "price_residual",
+    "gap_bps": 0.1418469335386332,
+    "gap_ci": [
+      -2.9781373634915767,
+      3.8731999124507426
+    ]
+  },
+  {
+    "ticker": "NG",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "all",
+    "n": 11658,
+    "days": 210,
+    "absolute_bps": 26.58546944009285,
+    "large_share": 0.10207582775776292,
+    "mae_gain_bps": 0.06038114194784154,
+    "brier_gain": -0.0002778051952791461,
+    "residual_bps": 1.6883499289166601,
+    "historical_median_mae_bps": 18.777435990471496,
+    "historical_median_rmse_bps": 34.56921396004757,
+    "price_mae_bps": 17.81251726900335,
+    "price_rmse_bps": 30.330915222146384,
+    "oi_mae_bps": 18.903610446674858,
+    "oi_rmse_bps": 32.52674604723519,
+    "both_mae_bps": 17.752136127055508,
+    "both_rmse_bps": 30.355619823667933,
+    "historical_brier": 0.09166066220621034,
+    "historical_direction_accuracy": 0.5034652562465803,
+    "price_brier": 0.08159816116316389,
+    "price_direction_accuracy": 0.5050155024621558,
+    "oi_brier": 0.08984972925735703,
+    "oi_direction_accuracy": 0.5126755425861754,
+    "both_brier": 0.08187596635844303,
+    "both_direction_accuracy": 0.5065657486777312,
+    "mae_gain_ci": [
+      0.00012803470556524717,
+      0.12162297935268826
+    ],
+    "brier_gain_ci": [
+      -0.0007958469066443269,
+      0.0002426345126203424
+    ],
+    "price_residual_ci": [
+      -0.6099700152569175,
+      4.951632050246037
+    ],
+    "oi_direction_gain_ci": [
+      0.0008874248108409492,
+      0.017835309820718622
+    ],
+    "oi_direction_gain": 0.009210286339595112
+  },
+  {
+    "ticker": "NG",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "events",
+    "n": 844,
+    "days": 182,
+    "absolute_bps": 40.2554034691818,
+    "large_share": 0.1990521327014218,
+    "mae_gain_bps": 0.28415623760516673,
+    "brier_gain": 0.0005966940932649621,
+    "residual_bps": 4.914076397396549,
+    "historical_median_mae_bps": 30.13685779463119,
+    "historical_median_rmse_bps": 58.459743177505516,
+    "price_mae_bps": 27.845904762292832,
+    "price_rmse_bps": 50.669299890736944,
+    "oi_mae_bps": 29.458628606840364,
+    "oi_rmse_bps": 53.69909843519051,
+    "both_mae_bps": 27.561748524687662,
+    "both_rmse_bps": 50.8386640817078,
+    "historical_brier": 0.16924170616113746,
+    "historical_direction_accuracy": 0.4833538840937115,
+    "price_brier": 0.14340021040768144,
+    "price_direction_accuracy": 0.4907521578298397,
+    "oi_brier": 0.1610031848597397,
+    "oi_direction_accuracy": 0.5191122071516646,
+    "both_brier": 0.1428035163144165,
+    "both_direction_accuracy": 0.4956843403205919,
+    "mae_gain_ci": [
+      -0.032020994277879,
+      0.5950190979371113
+    ],
+    "brier_gain_ci": [
+      -0.0021075071717516695,
+      0.003429888739251793
+    ],
+    "price_residual_ci": [
+      -2.1422963606231207,
+      13.661921735439531
+    ],
+    "oi_direction_gain_ci": [
+      -0.013534672804162776,
+      0.08537164510044018
+    ],
+    "oi_direction_gain": 0.035758323057953144
+  },
+  {
+    "ticker": "NG",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "quiet",
+    "n": 10814,
+    "days": 210,
+    "absolute_bps": 25.51857242506131,
+    "large_share": 0.09450712039948216,
+    "mae_gain_bps": 0.04291617239589199,
+    "brier_gain": -0.0003460572203883775,
+    "residual_bps": 1.4365917321904689,
+    "historical_median_mae_bps": 17.890867467934896,
+    "historical_median_rmse_bps": 31.96201322467405,
+    "price_mae_bps": 17.029441714690762,
+    "price_rmse_bps": 28.131632968794335,
+    "oi_mae_bps": 18.07982319614964,
+    "oi_rmse_bps": 30.25733529860788,
+    "both_mae_bps": 16.98652554229487,
+    "both_rmse_bps": 28.136511012080973,
+    "historical_brier": 0.08560569631958574,
+    "historical_direction_accuracy": 0.5050713934022649,
+    "price_brier": 0.07677469810024795,
+    "price_direction_accuracy": 0.5061546036435254,
+    "oi_brier": 0.0842964172055343,
+    "oi_direction_accuracy": 0.5121614967996061,
+    "both_brier": 0.07712075532063634,
+    "both_direction_accuracy": 0.5074347612013786,
+    "mae_gain_ci": [
+      -0.014791994976757242,
+      0.10585526643786204
+    ],
+    "brier_gain_ci": [
+      -0.0008293946424793327,
+      0.00011264262031008999
+    ],
+    "price_residual_ci": [
+      -0.5516575259626213,
+      4.25780854409692
+    ],
+    "oi_direction_gain_ci": [
+      -0.0019560482123614164,
+      0.016132793002706675
+    ],
+    "oi_direction_gain": 0.0070901033973412115
+  },
+  {
+    "ticker": "NG",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "event_minus_quiet",
+    "metric": "absolute",
+    "gap_bps": 14.736831044120489,
+    "gap_ci": [
+      7.6122264236797506,
+      22.904443409102214
+    ]
+  },
+  {
+    "ticker": "NG",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "event_minus_quiet",
+    "metric": "price_residual",
+    "gap_bps": 3.47748466520608,
+    "gap_ci": [
+      -1.8776909100729344,
+      10.02984907786327
+    ]
+  },
+  {
+    "ticker": "NR",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "all",
+    "n": 9610,
+    "days": 210,
+    "absolute_bps": 28.658780597610146,
+    "large_share": 0.1032258064516129,
+    "mae_gain_bps": 0.188644387888766,
+    "brier_gain": -0.0005602175788975713,
+    "residual_bps": 1.2565067853307073,
+    "historical_median_mae_bps": 20.25334998277854,
+    "historical_median_rmse_bps": 38.27995161343665,
+    "price_mae_bps": 19.451406725072893,
+    "price_rmse_bps": 34.25336296281781,
+    "oi_mae_bps": 20.519717430974246,
+    "oi_rmse_bps": 36.48847297214837,
+    "both_mae_bps": 19.262762337184128,
+    "both_rmse_bps": 34.27560001295589,
+    "historical_brier": 0.09258059461796024,
+    "historical_direction_accuracy": 0.4995591800749394,
+    "price_brier": 0.08325673964566466,
+    "price_direction_accuracy": 0.5055102490632577,
+    "oi_brier": 0.09108436753828167,
+    "oi_direction_accuracy": 0.5066122988759092,
+    "both_brier": 0.08381695722456223,
+    "both_direction_accuracy": 0.49944897509367425,
+    "mae_gain_ci": [
+      0.023177362982759013,
+      0.35625651335356434
+    ],
+    "brier_gain_ci": [
+      -0.0023493855977428043,
+      0.000918213796642998
+    ],
+    "price_residual_ci": [
+      -1.5334613921101619,
+      5.162236079698906
+    ],
+    "oi_direction_gain_ci": [
+      0.0014212700312386819,
+      0.013158128053746384
+    ],
+    "oi_direction_gain": 0.007053118800969804
+  },
+  {
+    "ticker": "NR",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "events",
+    "n": 745,
+    "days": 150,
+    "absolute_bps": 43.23890226099608,
+    "large_share": 0.20939597315436242,
+    "mae_gain_bps": -0.23354246477798207,
+    "brier_gain": -0.001710887911380485,
+    "residual_bps": 6.920675250934532,
+    "historical_median_mae_bps": 32.667369046556,
+    "historical_median_rmse_bps": 63.52743362240639,
+    "price_mae_bps": 29.718096684451147,
+    "price_rmse_bps": 55.02112038844357,
+    "oi_mae_bps": 31.779376703233428,
+    "oi_rmse_bps": 58.92592439104482,
+    "both_mae_bps": 29.95163914922912,
+    "both_rmse_bps": 54.97755356700697,
+    "historical_brier": 0.17751506243514922,
+    "historical_direction_accuracy": 0.5034867503486751,
+    "price_brier": 0.14687520831803547,
+    "price_direction_accuracy": 0.5202231520223152,
+    "oi_brier": 0.168024883919835,
+    "oi_direction_accuracy": 0.5299860529986054,
+    "both_brier": 0.14858609622941593,
+    "both_direction_accuracy": 0.5104602510460251,
+    "mae_gain_ci": [
+      -0.7869954337985755,
+      0.38261870343712423
+    ],
+    "brier_gain_ci": [
+      -0.008791656717633937,
+      0.004350238546424956
+    ],
+    "price_residual_ci": [
+      -2.3222767921692795,
+      19.502197843271176
+    ],
+    "oi_direction_gain_ci": [
+      -0.01963948894497619,
+      0.07152554869458745
+    ],
+    "oi_direction_gain": 0.026499302649930265
+  },
+  {
+    "ticker": "NR",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "quiet",
+    "n": 8865,
+    "days": 210,
+    "absolute_bps": 27.433491185402314,
+    "large_share": 0.09430344049633389,
+    "mae_gain_bps": 0.22412427567632687,
+    "brier_gain": -0.00046351713922472646,
+    "residual_bps": 0.7804993959483212,
+    "historical_median_mae_bps": 19.21009626563086,
+    "historical_median_rmse_bps": 35.34606318771379,
+    "price_mae_bps": 18.58861100936654,
+    "price_rmse_bps": 31.898012133369832,
+    "oi_mae_bps": 19.573474209560473,
+    "oi_rmse_bps": 33.933680250931886,
+    "both_mae_bps": 18.364486733690214,
+    "both_rmse_bps": 31.930202958249055,
+    "historical_brier": 0.0854428418233967,
+    "historical_direction_accuracy": 0.4992222089266483,
+    "price_brier": 0.07791034831335601,
+    "price_direction_accuracy": 0.5042479358621514,
+    "oi_brier": 0.08461841325692157,
+    "oi_direction_accuracy": 0.5046069163575446,
+    "both_brier": 0.07837386545258071,
+    "both_direction_accuracy": 0.4985042479358622,
+    "mae_gain_ci": [
+      0.07231361056293141,
+      0.3808590440461677
+    ],
+    "brier_gain_ci": [
+      -0.002035037873564687,
+      0.0009084939856842077
+    ],
+    "price_residual_ci": [
+      -1.5435647939778587,
+      3.928830954541384
+    ],
+    "oi_direction_gain_ci": [
+      0.0015788677147148466,
+      0.009567012751824375
+    ],
+    "oi_direction_gain": 0.005384707430896254
+  },
+  {
+    "ticker": "NR",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "event_minus_quiet",
+    "metric": "absolute",
+    "gap_bps": 15.805411075593764,
+    "gap_ci": [
+      6.577820776323104,
+      28.48080312876092
+    ]
+  },
+  {
+    "ticker": "NR",
+    "cohort": "archive_2026_Jan_Oct",
+    "group": "event_minus_quiet",
+    "metric": "price_residual",
+    "gap_bps": 6.140175854986211,
+    "gap_ci": [
+      -1.2362707931678574,
+      16.07891271064787
+    ]
+  }
+]

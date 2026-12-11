@@ -1,0 +1,26 @@
+{
+  "BR": {
+    "scale": {
+      "fiz_people_delta_15m": 0.03536299963689027,
+      "yur_contracts_delta_15m": 0.058722667007374905
+    },
+    "event_threshold": 1.3480668355265937,
+    "large_move_bps": 27.678654133644166
+  },
+  "NG": {
+    "scale": {
+      "fiz_people_delta_15m": 0.039548675367110646,
+      "yur_contracts_delta_15m": 0.056264589828448855
+    },
+    "event_threshold": 1.3365645976422775,
+    "large_move_bps": 58.192139984118384
+  },
+  "NR": {
+    "scale": {
+      "fiz_people_delta_15m": 0.027715406154017838,
+      "yur_contracts_delta_15m": 0.28948405917851916
+    },
+    "event_threshold": 1.565254011996191,
+    "large_move_bps": 62.013050388607496
+  }
+}

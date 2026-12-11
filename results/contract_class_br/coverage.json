@@ -1,0 +1,29 @@
+{
+  "ticker": "BR",
+  "snapshots": 62106,
+  "all_snapshots": 82946,
+  "min_snapshot": "2025-06-23 12:15:00",
+  "max_snapshot": "2026-10-30 23:50:00",
+  "series": [
+    "BRF6",
+    "BRG6",
+    "BRH6",
+    "BRJ6",
+    "BRK6",
+    "BRM6",
+    "BRN5",
+    "BRN6",
+    "BRQ5",
+    "BRQ6",
+    "BRU5",
+    "BRU6",
+    "BRV5",
+    "BRV6",
+    "BRX5",
+    "BRX6",
+    "BRZ5"
+  ],
+  "p0_and_p15_fraction": 0.9426625446816733,
+  "matched_p0_and_p15": 58545,
+  "filter_publication_0_to_60s": true
+}

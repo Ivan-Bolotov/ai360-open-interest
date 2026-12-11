@@ -1,0 +1,16 @@
+{
+  "rows": 164116,
+  "feature_columns": 73,
+  "screen_sizes": {
+    "main_effects": 174,
+    "interactions": 54,
+    "timing_effects": 108,
+    "volume_surprise_sensitivity": 24
+  },
+  "prefix_invariance_rows_per_market": {
+    "NG": 17000,
+    "NR": 17000,
+    "BR": 17000
+  },
+  "label_arithmetic_and_roles": "verified"
+}

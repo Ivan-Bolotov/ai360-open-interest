@@ -1,0 +1,29 @@
+{
+  "ticker": "NR",
+  "snapshots": 59423,
+  "all_snapshots": 59449,
+  "min_snapshot": "2025-07-14 18:25:00",
+  "max_snapshot": "2026-10-30 23:50:00",
+  "series": [
+    "NRF6",
+    "NRG6",
+    "NRH6",
+    "NRJ6",
+    "NRK6",
+    "NRM6",
+    "NRN5",
+    "NRN6",
+    "NRQ5",
+    "NRQ6",
+    "NRU5",
+    "NRU6",
+    "NRV5",
+    "NRV6",
+    "NRX5",
+    "NRX6",
+    "NRZ5"
+  ],
+  "p0_and_p15_fraction": 0.9018056981303536,
+  "matched_p0_and_p15": 53588,
+  "filter_publication_0_to_60s": true
+}

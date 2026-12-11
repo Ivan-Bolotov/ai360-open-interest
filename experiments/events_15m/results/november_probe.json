@@ -1,0 +1,31 @@
+[
+  {
+    "request": "NG_positions_ISS",
+    "http_status": "503",
+    "exit": 0,
+    "response_type": "non-JSON"
+  },
+  {
+    "request": "NG_positions_AlgoPack",
+    "http_status": "000",
+    "exit": 28
+  },
+  {
+    "request": "NGZ6_minute_candles",
+    "http_status": "503",
+    "exit": 0,
+    "response_type": "non-JSON"
+  },
+  {
+    "request": "NGZ6_trading_history",
+    "http_status": "503",
+    "exit": 0,
+    "response_type": "non-JSON"
+  },
+  {
+    "request": "NG_positions_October_control",
+    "http_status": "503",
+    "exit": 0,
+    "response_type": "non-JSON"
+  }
+]

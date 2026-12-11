@@ -1,0 +1,30 @@
+{
+  "ticker": "NG",
+  "snapshots": 62087,
+  "all_snapshots": 82927,
+  "min_snapshot": "2025-06-23 12:15:00",
+  "max_snapshot": "2026-10-30 23:50:00",
+  "series": [
+    "NGF6",
+    "NGG6",
+    "NGH6",
+    "NGJ6",
+    "NGK6",
+    "NGM5",
+    "NGM6",
+    "NGN5",
+    "NGN6",
+    "NGQ5",
+    "NGQ6",
+    "NGU5",
+    "NGU6",
+    "NGV5",
+    "NGV6",
+    "NGX5",
+    "NGX6",
+    "NGZ5"
+  ],
+  "p0_and_p15_fraction": 0.9420812730523298,
+  "matched_p0_and_p15": 58491,
+  "filter_publication_0_to_60s": true
+}

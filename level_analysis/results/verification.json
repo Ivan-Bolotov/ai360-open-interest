@@ -1,0 +1,37 @@
+{
+  "panels": [
+    {
+      "panel": "NG",
+      "rows": 82927,
+      "exact_price_checks": 1500,
+      "all_four_ratios": "passed",
+      "previous_day_contract_selection": "passed"
+    },
+    {
+      "panel": "BR",
+      "rows": 82946,
+      "exact_price_checks": 1500,
+      "all_four_ratios": "passed",
+      "previous_day_contract_selection": "passed"
+    },
+    {
+      "panel": "NR",
+      "rows": 59449,
+      "exact_price_checks": 1500,
+      "all_four_ratios": "passed",
+      "previous_day_contract_selection": "passed"
+    },
+    {
+      "panel": "historical",
+      "rows": 15745,
+      "exact_price_checks": 1500,
+      "all_four_ratios": "passed",
+      "previous_day_contract_selection": "passed"
+    }
+  ],
+  "historical_volume_comparable_days": 67,
+  "historical_volume_max_relative_difference": 0.0031674927481946708,
+  "historical_requests": 299,
+  "historical_plan_fixed_before_correlations": true,
+  "unfilled_missing_prices": true
+}

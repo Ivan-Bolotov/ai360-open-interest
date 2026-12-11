@@ -1,0 +1,311 @@
+{
+  "protocol": "NG holdout v1",
+  "calibration_end_exclusive": "2026-01-01 00:00:00",
+  "historical_end_exclusive": "2026-11-01 00:00:00",
+  "fresh_window": [
+    "2026-11-01",
+    "2026-12-01"
+  ],
+  "primary": "NG equal-day high-minus-low raw five-minute return",
+  "primary_direction": "negative",
+  "cutoffs_by_ticker": {
+    "BR": [
+      -0.005604182843750849,
+      0.004716217849144312
+    ],
+    "NG": [
+      -0.006042253695676147,
+      0.005731141727960049
+    ],
+    "NR": [
+      -0.004332662113125906,
+      0.004234943728584657
+    ]
+  },
+  "price_context": [
+    "return_last_minute",
+    "return_previous_minute",
+    "past_return_15m",
+    "past_rv_15m",
+    "past_log_volume_15m",
+    "price_during_oi_bps",
+    "clock_sin",
+    "clock_cos"
+  ],
+  "oi_feature": "fiz_people_delta_5m",
+  "historical": {
+    "BR": {
+      "n": 35728,
+      "calendar_days": 211,
+      "groups": {
+        "middle": 20815,
+        "high": 7664,
+        "low": 7249
+      },
+      "metrics": [
+        {
+          "model": "zero",
+          "n": 35728,
+          "mae_bps": 14.10864787706073,
+          "rmse_bps": 22.474602003348586,
+          "direction_pct": null
+        },
+        {
+          "model": "ridge_base",
+          "n": 35728,
+          "mae_bps": 14.144785077615667,
+          "rmse_bps": 22.499469008461446,
+          "direction_pct": 50.32154808671614
+        },
+        {
+          "model": "ridge_oi",
+          "n": 35728,
+          "mae_bps": 14.141686444918731,
+          "rmse_bps": 22.495596197924694,
+          "direction_pct": 50.208060526698674
+        },
+        {
+          "model": "hist_base",
+          "n": 35728,
+          "mae_bps": 14.219572178023638,
+          "rmse_bps": 22.578826441978006,
+          "direction_pct": 50.12367234104467
+        },
+        {
+          "model": "hist_oi",
+          "n": 35728,
+          "mae_bps": 14.213820162347686,
+          "rmse_bps": 22.569980596849884,
+          "direction_pct": 50.190600902080604
+        }
+      ],
+      "incremental_mae": [
+        {
+          "model": "ridge",
+          "pooled_mae_gain_bps": 0.0030986326969357192,
+          "daily_mae_gain_bps": 0.0042612560859073,
+          "ci_95_bps": [
+            0.00045684907524560993,
+            0.008282827684167604
+          ]
+        },
+        {
+          "model": "hist",
+          "pooled_mae_gain_bps": 0.00575201567595515,
+          "daily_mae_gain_bps": 0.0052791045259827805,
+          "ci_95_bps": [
+            -0.0020793001092043783,
+            0.012636792484941562
+          ]
+        }
+      ],
+      "tail_effects": [
+        {
+          "target": "target_5m_bps",
+          "n_paired_days": 208,
+          "daily_high_minus_low_bps": 0.2390244958486132,
+          "pooled_high_minus_low_bps": -0.034496585622071016,
+          "ci_95_bps": [
+            -0.5521407411995398,
+            1.0167639418939995
+          ]
+        },
+        {
+          "target": "residual",
+          "n_paired_days": 208,
+          "daily_high_minus_low_bps": 0.658762983987179,
+          "pooled_high_minus_low_bps": 0.40405621310913475,
+          "ci_95_bps": [
+            -0.11625532274347072,
+            1.414126102319453
+          ]
+        }
+      ],
+      "train_n": 18265,
+      "retained_archive_rows_fraction": 0.9463324861975287
+    },
+    "NG": {
+      "n": 34754,
+      "calendar_days": 210,
+      "groups": {
+        "middle": 21932,
+        "low": 6563,
+        "high": 6259
+      },
+      "metrics": [
+        {
+          "model": "zero",
+          "n": 34754,
+          "mae_bps": 15.547888796519922,
+          "rmse_bps": 25.167898521126673,
+          "direction_pct": null
+        },
+        {
+          "model": "ridge_base",
+          "n": 34754,
+          "mae_bps": 15.57882824227076,
+          "rmse_bps": 25.163123245111937,
+          "direction_pct": 50.150361507454086
+        },
+        {
+          "model": "ridge_oi",
+          "n": 34754,
+          "mae_bps": 15.578906274635472,
+          "rmse_bps": 25.15478607603113,
+          "direction_pct": 50.58545012476806
+        },
+        {
+          "model": "hist_base",
+          "n": 34754,
+          "mae_bps": 15.599395643766591,
+          "rmse_bps": 25.205032009782137,
+          "direction_pct": 51.00774201804338
+        },
+        {
+          "model": "hist_oi",
+          "n": 34754,
+          "mae_bps": 15.603686725778449,
+          "rmse_bps": 25.199822913640155,
+          "direction_pct": 51.2220871456907
+        }
+      ],
+      "incremental_mae": [
+        {
+          "model": "ridge",
+          "pooled_mae_gain_bps": -7.803236471165167e-05,
+          "daily_mae_gain_bps": -0.0012894623670027308,
+          "ci_95_bps": [
+            -0.006286246286769618,
+            0.0034459099225894563
+          ]
+        },
+        {
+          "model": "hist",
+          "pooled_mae_gain_bps": -0.004291082011855869,
+          "daily_mae_gain_bps": -0.006015816920568855,
+          "ci_95_bps": [
+            -0.01664592592096703,
+            0.004504071263277183
+          ]
+        }
+      ],
+      "tail_effects": [
+        {
+          "target": "target_5m_bps",
+          "n_paired_days": 208,
+          "daily_high_minus_low_bps": -1.6259428372682168,
+          "pooled_high_minus_low_bps": -2.255308612323053,
+          "ci_95_bps": [
+            -2.5091722454554537,
+            -0.7639483830708882
+          ]
+        },
+        {
+          "target": "residual",
+          "n_paired_days": 208,
+          "daily_high_minus_low_bps": -1.7344672394864058,
+          "pooled_high_minus_low_bps": -2.387132276754947,
+          "ci_95_bps": [
+            -2.614121353565037,
+            -0.8681340025420266
+          ]
+        }
+      ],
+      "train_n": 19630,
+      "retained_archive_rows_fraction": 0.9503040469700147
+    },
+    "NR": {
+      "n": 27205,
+      "calendar_days": 210,
+      "groups": {
+        "middle": 16338,
+        "low": 5549,
+        "high": 5318
+      },
+      "metrics": [
+        {
+          "model": "zero",
+          "n": 27205,
+          "mae_bps": 17.176544506053755,
+          "rmse_bps": 28.035227569409717,
+          "direction_pct": null
+        },
+        {
+          "model": "ridge_base",
+          "n": 27205,
+          "mae_bps": 17.2168774125356,
+          "rmse_bps": 28.05006977272234,
+          "direction_pct": 49.57986588026178
+        },
+        {
+          "model": "ridge_oi",
+          "n": 27205,
+          "mae_bps": 17.226913061474374,
+          "rmse_bps": 28.04531566702177,
+          "direction_pct": 49.95960248848671
+        },
+        {
+          "model": "hist_base",
+          "n": 27205,
+          "mae_bps": 17.30724897465729,
+          "rmse_bps": 28.11996771793859,
+          "direction_pct": 50.517088147370124
+        },
+        {
+          "model": "hist_oi",
+          "n": 27205,
+          "mae_bps": 17.30552124951204,
+          "rmse_bps": 28.132082729225463,
+          "direction_pct": 50.96550052516765
+        }
+      ],
+      "incremental_mae": [
+        {
+          "model": "ridge",
+          "pooled_mae_gain_bps": -0.010035648938777519,
+          "daily_mae_gain_bps": -0.010868998812481961,
+          "ci_95_bps": [
+            -0.01820231812533334,
+            -0.0035545086136353436
+          ]
+        },
+        {
+          "model": "hist",
+          "pooled_mae_gain_bps": 0.0017277251452522812,
+          "daily_mae_gain_bps": 0.0006558274456595303,
+          "ci_95_bps": [
+            -0.013802090838783018,
+            0.014169759104856915
+          ]
+        }
+      ],
+      "tail_effects": [
+        {
+          "target": "target_5m_bps",
+          "n_paired_days": 205,
+          "daily_high_minus_low_bps": -0.7430769909955683,
+          "pooled_high_minus_low_bps": -2.362466082997237,
+          "ci_95_bps": [
+            -1.7773824181213609,
+            0.28207361284841215
+          ]
+        },
+        {
+          "target": "residual",
+          "n_paired_days": 205,
+          "daily_high_minus_low_bps": -0.728392708414606,
+          "pooled_high_minus_low_bps": -2.3561558790495063,
+          "ci_95_bps": [
+            -1.7572310953648753,
+            0.2950195730952399
+          ]
+        }
+      ],
+      "train_n": 12665,
+      "retained_archive_rows_fraction": 0.8000722412858949
+    }
+  },
+  "fresh": {
+    "status": "no_fresh_data"
+  }
+}

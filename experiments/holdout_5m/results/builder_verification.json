@@ -1,0 +1,27 @@
+{
+  "sample": "Already seen October dates only",
+  "built_rows": 1807,
+  "matched_keys": 1807,
+  "checks": {
+    "target_5m_bps": {
+      "compared": 1788,
+      "max_abs_difference": 0.0
+    },
+    "fiz_people_delta_5m": {
+      "compared": 1775,
+      "max_abs_difference": 0.0
+    },
+    "past_return_15m": {
+      "compared": 1755,
+      "max_abs_difference": 0.0
+    },
+    "past_rv_15m": {
+      "compared": 1755,
+      "max_abs_difference": 0.0
+    },
+    "past_log_volume_15m": {
+      "compared": 1759,
+      "max_abs_difference": 0.0
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "built_rows": 1807,
+  "reference_rows": 1807,
+  "matched_rows": 1807,
+  "matching_nonempty_values": {
+    "exit": 1807,
+    "fiz_people_delta_15m": 1723,
+    "fiz_people_delta_5m": 1775,
+    "fiz_people_log": 1807,
+    "hour_msk": 1807,
+    "past_log_volume_15m": 1759,
+    "past_return_15m": 1755,
+    "past_rv_15m": 1755,
+    "return_last_minute": 1807,
+    "return_previous_minute": 1807,
+    "target_bps": 1807,
+    "yur_contracts_delta_15m": 1723,
+    "yur_contracts_delta_5m": 1775,
+    "yur_contracts_log": 1807
+  }
+}
